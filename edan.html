@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARSENA LUCIENDRA • Official</title>
+    
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animate">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+    
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursor-follower"></div>
+    
+    <!-- Top Bar with Date Time & Status & Hamburger -->
+    <div class="top-bar">
+        <div class="datetime" id="datetime">
+            <span id="time">--:--:-- WIB</span>
+            <span id="date">---, -- --- ----</span>
+        </div>
+        <div style="display: flex; align-items: center; gap: 15px;">
+            <div class="status">
+                <div class="status-dot"></div>
+                <span class="status-text">Active</span>
+            </div>
+            <!-- Hamburger Menu Button -->
+            <div class="hamburger-btn" id="hamburgerBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Navigation Menu (Hidden by default) -->
+    <div class="nav-menu" id="navMenu">
+        <a href="#home"><i class="fas fa-home"></i> Home</a>
+        <a href="#services"><i class="fas fa-cog"></i> Services</a>
+        <a href="#projects"><i class="fas fa-code-branch"></i> Projects</a>
+        <a href="#testimonials"><i class="fas fa-star"></i> Testimonials</a>
+        <a href="#contact"><i class="fas fa-envelope"></i> Contact</a>
+    </div>
+    
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-subtitle animate__animated animate__fadeInUp">CREATIVE DEVELOPER</div>
+            <h1 class="hero-title animate__animated animate__fadeInUp">
+                <span>ARSENA</span> LUCIENDRA
+            </h1>
+            <p class="hero-desc animate__animated animate__fadeInUp">
+                Developer & Creator. Membangun solusi digital inovatif 
+                dengan teknologi terkini.
+            </p>
+            <div class="hero-buttons animate__animated animate__fadeInUp">
+                <a href="#projects" class="btn-primary">Lihat Project</a>
+                <a href="#contact" class="btn-outline">Hubungi Saya</a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="section-header">
+            <div class="section-subtitle">LAYANAN</div>
+            <h2 class="section-title">Apa yang Saya Tawarkan</h2>
+            <p class="section-desc">
+                Solusi kreatif untuk kebutuhan digital Anda dengan kualitas terbaik
+            </p>
+        </div>
+        
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+                <h3 class="service-title">Web Development</h3>
+                <p class="service-desc">
+                    Membangun website modern dengan teknologi terkini untuk performa maksimal
+                </p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-paint-brush"></i>
+                </div>
+                <h3 class="service-title">UI/UX Design</h3>
+                <p class="service-desc">
+                    Desain antarmuka yang indah dan pengalaman pengguna yang memukau
+                </p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <h3 class="service-title">Mobile Apps</h3>
+                <p class="service-desc">
+                    Aplikasi mobile native & hybrid dengan performa tinggi dan UI smooth
+                </p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <h3 class="service-title">Bot Development</h3>
+                <p class="service-desc">
+                    Pembuatan bot WhatsApp, Telegram, dan Discord dengan fitur lengkap
+                </p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-cloud"></i>
+                </div>
+                <h3 class="service-title">Cloud Solutions</h3>
+                <p class="service-desc">
+                    Deployment dan manajemen server dengan Vercel, Netlify, dan lainnya
+                </p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-rocket"></i>
+                </div>
+                <h3 class="service-title">Performance</h3>
+                <p class="service-desc">
+                    Optimasi kecepatan website untuk pengalaman pengguna maksimal
+                </p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="section-header">
+            <div class="section-subtitle">PROJECTS</div>
+            <h2 class="section-title">Karya Terbaru</h2>
+            <p class="section-desc">
+                Project terbaru yang telah saya kembangkan
+            </p>
+        </div>
+        
+        <div class="projects-grid">
+            <!-- Project 1: Sewa Bot -->
+            <a href="https://senaxlann.biz.id" target="_blank" class="project-card">
+                <div class="project-img">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <div class="project-content">
+                    <div class="project-category">WEBSITE</div>
+                    <h3 class="project-title">ORDER SEWA BOT</h3>
+                    <div class="project-url">senaxlann.biz.id</div>
+                    <div class="project-link">
+                        Kunjungi <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+            </a>
+            
+            <!-- Project 2: Web Deployer -->
+            <a href="https://arsen-deploy-vercel.vercel.app/" target="_blank" class="project-card">
+                <div class="project-img">
+                    <i class="fas fa-cloud-upload-alt"></i>
+                </div>
+                <div class="project-content">
+                    <div class="project-category">TOOLS</div>
+                    <h3 class="project-title">WEB DEPLOYER</h3>
+                    <div class="project-url">arsen-deploy-vercel.vercel.app</div>
+                    <div class="project-link">
+                        Kunjungi <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </section>
+    
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="section-header">
+            <div class="section-subtitle">TESTIMONIALS</div>
+            <h2 class="section-title">APA KATA MEREKA TENTANG SENA</h2>
+            <p class="section-desc">
+                Pendapat dan pengalaman klien setelah bekerja sama
+            </p>
+        </div>
+        
+        <div class="testimonials-container">
+            <div class="testimonials-grid" id="testimonialsGrid">
+                <!-- Testimonials will be loaded here from localStorage -->
+            </div>
+            
+            <!-- Add Testimonial Form -->
+            <div class="testimonial-form-container">
+                <h3 class="form-title">BERKOMENTAR</h3>
+                <form id="testimonialForm">
+                    <div class="form-group">
+                        <input type="text" class="form-input" id="reviewerName" placeholder="Nama Lengkap" required>
+                    </div>
+                    
+                    <!-- Star Rating -->
+                    <div class="rating-container">
+                        <label class="rating-label">Rating:</label>
+                        <div class="rating-stars" id="ratingStars">
+                            <i class="far fa-star" data-rating="1"></i>
+                            <i class="far fa-star" data-rating="2"></i>
+                            <i class="far fa-star" data-rating="3"></i>
+                            <i class="far fa-star" data-rating="4"></i>
+                            <i class="far fa-star" data-rating="5"></i>
+                        </div>
+                        <input type="hidden" id="ratingValue" value="5">
+                    </div>
+                    
+                    <div class="form-group">
+                        <textarea class="form-input form-textarea" id="reviewerComment" placeholder="Tulis Komentar..." required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="form-submit">
+                        Kirim Komentar <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="section-header">
+            <div class="section-subtitle">HUBUNGI SAYA</div>
+            <h2 class="section-title">Mari Bekerja Sama</h2>
+            <p class="section-desc">
+                Punya project menarik? Yuk diskusi dan wujudkan bersama
+            </p>
+        </div>
+        
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3 class="contact-title">Ada Ide?</h3>
+                <p class="contact-text">
+                    Saya selalu terbuka untuk diskusi project baru. 
+                    Kirim pesan dan saya akan segera merespon.
+                </p>
+                
+                <!-- Email -->
+                <div class="contact-detail" onclick="window.location.href='mailto:senascripthub@gmail.com'">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div>
+                        <div class="contact-label">Email</div>
+                        <div class="contact-value">senascripthub@gmail.com</div>
+                    </div>
+                </div>
+                
+                <!-- WhatsApp -->
+                <div class="contact-detail" onclick="window.location.href='https://wa.me/6282197350500'">
+                    <div class="contact-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <div>
+                        <div class="contact-label">WhatsApp</div>
+                        <div class="contact-value">+62 821-9735-0500</div>
+                    </div>
+                </div>
+                
+                <!-- GitHub -->
+                <div class="contact-detail" onclick="window.location.href='https://github.com/SenaLucien'">
+                    <div class="contact-icon">
+                        <i class="fab fa-github"></i>
+                    </div>
+                    <div>
+                        <div class="contact-label">GitHub</div>
+                        <div class="contact-value">github.com/SenaLucien</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-info">
+                <h3 class="contact-title">Lokasi</h3>
+                <p class="contact-text">
+                    Berbasis di Jakarta, Indonesia. Siap bekerja secara remote maupun onsite.
+                </p>
+                
+                <div class="contact-detail">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div>
+                        <div class="contact-label">Alamat</div>
+                        <div class="contact-value">Jakarta, Indonesia</div>
+                    </div>
+                </div>
+                
+                <div class="contact-detail">
+                    <div class="contact-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div>
+                        <div class="contact-label">Jam Kerja</div>
+                        <div class="contact-value">Senin - Jumat, 09:00 - 18:00 WIB</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-logo animate-float">ARSENA LUCIENDRA</div>
+        <div class="footer-social">
+            <a href="https://github.com/SenaLucien" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://wa.me/6282197350500" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            <a href="mailto:senascripthub@gmail.com"><i class="fas fa-envelope"></i></a>
+            <a href="https://senaxlann.biz.id" target="_blank"><i class="fas fa-globe"></i></a>
+        </div>
+        <div class="footer-github">
+            <a href="https://github.com/SenaLucien" target="_blank">github.com/SenaLucien</a>
+        </div>
+        <div class="footer-copyright">
+            © 2026 ARSENA LUCIENDRA — All Rights Reserved
+        </div>
+    </footer>
+    
+    <!-- Custom JS -->
+    <script src="kontol.js"></script>
+</body>
+</html>
